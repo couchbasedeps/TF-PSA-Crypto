@@ -1,0 +1,12 @@
+{
+    "prefix":       "cbl_external",
+    "type":         "opaque",
+    "location":     "0x800001",
+    "headers":      ["cbl_external_key.h"],
+    "capabilities": [
+        {
+            "_comment":     "Private keys held outside this process (Keychain, NCrypt): import a descriptor, export the public key",
+            "entry_points": ["import_key", "export_public_key"]
+        }
+    ]
+}
